@@ -1,0 +1,55 @@
+{
+  "remote-config": {
+    "conditions": [
+      {
+        "id": "on-get-string",
+        "scriptName": "OnGetString",
+        "highlight": false,
+        "isTrigger": true
+      },
+      {
+        "id": "on-error",
+        "scriptName": "OnError",
+        "highlight": false,
+        "isTrigger": true
+      }
+    ],
+    "actions": [
+      {
+        "id": "get-string",
+        "scriptName": "GetString",
+        "highlight": false,
+        "isAsync": true,
+        "params": [
+          {
+            "id": "hour",
+            "type": "number",
+            "initialValue": "12"
+          },
+          {
+            "id": "key",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "response-value",
+        "expressionName": "ResponseValue",
+        "returnType": "any"
+      }
+    ]
+  },
+  "error": {
+    "conditions": [],
+    "actions": [],
+    "expressions": [
+      {
+        "id": "error-msg",
+        "expressionName": "ErrorMsg",
+        "returnType": "any"
+      }
+    ]
+  }
+}

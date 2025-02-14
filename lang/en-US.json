@@ -1,0 +1,57 @@
+{
+  "languageTag": "en-US",
+  "fileDescription": "Strings for Remote Config Plugin",
+  "text": {
+    "plugins": {
+      "emi_indo_remoteconfigbasic": {
+        "name": "Remote Config",
+        "description": "You can use Firebase Remote Config to define parameters in your app and update their values in the cloud, allowing you to modify the appearance and behavior of your app without distributing an app update.",
+        "help-url": "https://www.construct.net/en/game-assets/addons/firebase-remote-config-3618",
+        "properties": {},
+        "aceCategories": {
+          "remote-config": "remote-config",
+          "error": "error"
+        },
+        "conditions": {
+          "on-get-string": {
+            "list-name": "On Get String",
+            "display-text": "On Get String",
+            "description": "On Get String"
+          },
+          "on-error": {
+            "list-name": "On Error",
+            "display-text": "On Error",
+            "description": "On Error"
+          }
+        },
+        "actions": {
+          "get-string": {
+            "list-name": "Get String",
+            "display-text": "Get String, [b]{0}[/b]: Hours (key: [b]{1}[/b])",
+            "description": "Get parameter values to use in your app",
+            "params": {
+              "hour": {
+                "name": "Hours :",
+                "desc": "During development, it's recommended to set a relatively low minimum fetch interval."
+              },
+              "key": {
+                "name": "Key :",
+                "desc": "Parameter name (key)"
+              }
+            }
+          }
+        },
+        "expressions": {
+          "response-value": {
+            "translated-name": "Response Value",
+            "description": "Response string Value"
+          },
+          "error-msg": {
+            "translated-name": "Error Msg",
+            "description": "error"
+          }
+        }
+      }
+    }
+  }
+}
